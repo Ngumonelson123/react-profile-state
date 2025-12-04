@@ -1,70 +1,93 @@
-# Getting Started with Create React App
+# React Class-Based Component Checkpoint
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project demonstrates the use of a **class-based component** in React, implementing state management, conditional rendering, and lifecycle methods.
 
-## Available Scripts
+The application displays a personal profile with a button that toggles the display and includes a live timer that tracks how long the component has been mounted.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features Implemented
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+✅ Class-based React component  
+✅ State management  
+✅ Boolean toggle for showing profile  
+✅ React lifecycle method (`componentDidMount`)  
+✅ Time counter using `setInterval`  
+✅ Conditional rendering  
+✅ Inline styling for UI  
+✅ Cleanup using `componentWillUnmount`  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📁 Project Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+src/
+├── App.js
+├── index.js
+├── index.css
+└── App.css
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📦 Technologies Used
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React (Class Components)
+- JavaScript (ES6)
+- CSS (Inline and External)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ⚙️ How to Run the Project
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 1️⃣ Install dependencies
+```bash
+npm install
+🧠 Concepts Practiced
+✅ State
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The app uses state to store:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Personal information
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Toggle status
 
-## Learn More
+Live timer value
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+✅ Lifecycle Method
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+componentDidMount() starts a timer when the component loads.
 
-### Code Splitting
+✅ setInterval
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The app updates a timer every second showing how long the component has been mounted.
 
-### Analyzing the Bundle Size
+✅ Conditional Rendering
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The profile appears only when the shows state is true.
+📝 Example State Structure
+state = {
+  Person: {
+    fullName: "Example Name",
+    bio: "Example bio",
+    imgSrc: "Image URL",
+    profession: "Example profession"
+  },
+  shows: false,
+  timeInterval: 0
+};
 
-### Making a Progressive Web App
+📌 User Interaction
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Click Show Profile → Displays the profile
 
-### Advanced Configuration
+Click Hide Profile → Hides the profile
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Timer keeps running from initial mount
 
-### Deployment
+👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Nelson Ngumo
 
-### `npm run build` fails to minify
+📄 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is open-source and free for educational use.
